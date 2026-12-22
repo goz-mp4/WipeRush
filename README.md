@@ -15,6 +15,10 @@ Auto-arm and early Rust launch are enabled by default. Adjust them under **Setti
 
 **Test wipe sends a real join request.** Wipe estimates depend on server information. WipeRush cannot guarantee a queue position or bypass admission rules.
 
+## Save a server from Rust
+
+With WipeRush 2.4.2 or later running, start joining a new server in Rust. Open WipeRush from the tray if needed. Choose **Add server** to save the detected address or **Not now** to dismiss it. The prompt appears when Rust starts connecting, even if the join later fails. Your current selection stays in place.
+
 ## Updates
 
 - **Version 2.4.0 and later** checks at startup and every six hours. Choose **Check for updates** to check sooner. Review the release notes, download the update and choose **Restart to update** when ready. Save edits and disarm the selected server first.
