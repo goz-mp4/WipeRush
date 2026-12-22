@@ -17,7 +17,7 @@ Auto-arm and early Rust launch are enabled by default. Adjust them under **Setti
 
 ## Find an upcoming wipe
 
-Open **Server browser → Wiping soon** to search the next seven days. Filter by region and time, then choose **Add & select**. WipeRush combines regional and worldwide listings from [Wipe Board](https://wipeboard.net/api) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), removes duplicates and displays estimates in Windows local time. Each feed is capped at 100 listings, so coverage varies. The directory refreshes every five minutes while the browser is visible. During outages, recent listings stay available for up to 15 minutes. Search text stays local. A saved directory estimate applies to one upcoming wipe and can inform auto-arm.
+Open **Server browser → Wiping soon** to search the next seven days. Filter by region and time, then choose **Add & select**. WipeRush combines regional and worldwide listings from [Wipe Board](https://wipeboard.net/api) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), removes duplicates and displays estimates in Windows local time. Each feed is capped at 100 listings, so coverage varies. The directory refreshes every five minutes while the browser is visible. During outages, recent listings stay available for up to 15 minutes. Search text stays local. WipeRush checks saved game and query ports against Steam and Rust. When a saved directory estimate expires, the app looks up the public server name returned by Rust on Wipe Board and checks the address. If no server schedule is available, the dashboard shows Unknown and labels the monthly force estimate separately. Auto-arm can still watch for the monthly force wipe.
 
 ## Save a server from Rust
 
