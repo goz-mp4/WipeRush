@@ -15,6 +15,10 @@ Auto-arm and early Rust launch are enabled by default. Adjust them under **Setti
 
 **Test wipe sends a real join request.** Wipe estimates depend on server information. WipeRush cannot guarantee a queue position or bypass admission rules.
 
+## Find an upcoming wipe
+
+Open **Server browser → Wiping soon** to search the next seven days. Filter by region and time, then choose **Add & select**. WipeRush combines regional and worldwide listings from [Wipe Board](https://wipeboard.net/api) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), removes duplicates and displays estimates in Windows local time. Each feed is capped at 100 listings, so coverage varies. The directory refreshes every five minutes while the browser is visible. During outages, recent listings stay available for up to 15 minutes. Search text stays local. A saved directory estimate applies to one upcoming wipe and can inform auto-arm.
+
 ## Save a server from Rust
 
 With WipeRush 2.4.2 or later running, start joining a new server in Rust. Open WipeRush from the tray if needed. Choose **Add server** to save the detected address or **Not now** to dismiss it. The prompt appears when Rust starts connecting, even if the join later fails. Your current selection stays in place.
@@ -28,6 +32,6 @@ The updater verifies the signed release manifest and the downloaded executable. 
 
 ## Local data
 
-Standalone releases keep your saved servers, settings and logs in `%LOCALAPPDATA%\RustWipeAutoConnect`. Updating the executable leaves this folder in place. WipeRush reads local Rust connection logs, queries game servers and contacts Steam and GitHub. Optional Quick Join stores a local image mask of the calibrated server row and moves the mouse to click it.
+Standalone releases keep your saved servers, settings and logs in `%LOCALAPPDATA%\RustWipeAutoConnect`. Updating the executable leaves this folder in place. WipeRush reads local Rust connection logs, queries game servers and contacts Steam, Wipe Board and GitHub. Optional Quick Join stores a local image mask of the calibrated server row and moves the mouse to click it.
 
 This repository hosts Windows releases. The source archives GitHub generates from this repository do not contain the app.
